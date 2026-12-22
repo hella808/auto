@@ -1,0 +1,4 @@
+Pillow>=10.1,<13
+opencv-python>=4.10,<5
+numpy>=1.26,<3
+openvino>=2024.6,<2026

@@ -1,0 +1,20 @@
+# Ключи и токены (не коммитить!)
+dolphin.token
+dolphin.dpapi
+dolphin-profiles.dpapi
+dolphin-profiles.cache
+x-api.key
+*.key
+*.token
+
+# Логи и кэш
+*.log
+__pycache__/
+*.pyc
+node_modules/
+lite-vk-runtime/
+lite-filters-runtime/
+
+telegram-keys.ini
+vk_limits.json
+vk_checked.jsonl
